@@ -1,0 +1,27 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #252525;
+    font-family: "Chalkboard", cursive;
+}
+
+.m-heading {
+    font-family: "Times New Roman", serif;
+}
+
+.text-white {
+    color: white;
+}
+
+.main-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://t4.ftcdn.net/jpg/08/81/87/47/360_F_881874797_hyH8aO24AU6Bg39Vju2g69Rb4r3zmxBL.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+}
